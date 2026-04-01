@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Thiệp Mời Đám Cưới</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#fff0f5;
+padding:50px;
+}
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,0,0,0.1);
+display:inline-block;
+}
+h1{
+color:#e91e63;
+}
+h2{
+color:#333;
+}
+.info{
+font-size:20px;
+margin:15px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>💍 Thiệp Mời Đám Cưới 💍</h1>
+
+<h2>Chú rể: Huy Gút</h2>
+<h2>Cô dâu: Phương Nhi</h2>
+
+<div class="info">
+🕛 Thời gian: 12:00 - 12/04/2026
+</div>
+
+<div class="info">
+📍 Địa điểm: Tổ dân phố Nghĩa Trang<br>
+Mỹ Hào - Hưng Yên
+</div>
+
+<p style="margin-top:30px;font-size:18px">
+Rất hân hạnh được đón tiếp!
+</p>
+
+</div>
+
+</body>
+</html>
